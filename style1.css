@@ -1,0 +1,62 @@
+/* Naurah Shafwah Muthmainnah_202432007 */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f1f1f1;
+}
+
+header {
+    background: #69a7be;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    border: 1px solid white;
+    padding: 4px 8px;
+    margin: 0 3px;
+    font-size: 11px;
+}
+
+nav a.active {
+    background: white;
+    color: #69a7be;
+}
+
+main {
+    padding: 25px;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+.styled-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border: 1px solid #69a7be;
+}
+
+.styled-table th,
+.styled-table td {
+    border: 1px solid #dcdcdc;
+    padding: 15px 10px;
+    font-size: 12px;
+}
+
+.styled-table th {
+    background: #69a7be;
+    color: white;
+}
+
+.styled-table td {
+    background: #f8f8f8;
+}

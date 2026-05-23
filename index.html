@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Sistem Informasi Laboratorium</title>
+
+    <style>
+
+        body{
+            margin:0;
+            font-family: Arial, sans-serif;
+            background:#f1f1f1;
+        }
+
+        header{
+            background:#2c3e50;
+            color:white;
+            text-align:center;
+            padding:40px 20px;
+        }
+
+        header h1{
+            margin:0;
+            font-size:40px;
+        }
+
+        header p{
+            margin-top:10px;
+            font-size:16px;
+        }
+
+        .container{
+            display:flex;
+            justify-content:center;
+            gap:20px;
+            flex-wrap:wrap;
+            padding:40px 20px;
+        }
+
+        .card{
+            background:white;
+            width:250px;
+            padding:25px;
+            border-radius:10px;
+            box-shadow:0 2px 10px rgba(0,0,0,0.1);
+            text-align:center;
+        }
+
+        .card h2{
+            margin-bottom:15px;
+            color:#2c3e50;
+        }
+
+        .card p{
+            font-size:14px;
+            margin-bottom:20px;
+        }
+
+        .card a{
+            text-decoration:none;
+            background:#3498db;
+            color:white;
+            padding:10px 20px;
+            border-radius:5px;
+            display:inline-block;
+        }
+
+        .card a:hover{
+            background:#217dbb;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Sistem Informasi Laboratorium</h1>
+        <p>Portal Management Laboratorium Institut Teknologi PLN</p>
+    </header>
+
+    <div class="container">
+
+        <div class="card">
+            <h2>Inventaris</h2>
+            <p>Melihat daftar perangkat laboratorium.</p>
+            <a href="inventaris.html">Buka</a>
+        </div>
+
+        <div class="card">
+            <h2>Stok Barang</h2>
+            <p>Melihat data stok komponen laboratorium.</p>
+            <a href="stok.html">Buka</a>
+        </div>
+
+        <div class="card">
+            <h2>Pendaftaran</h2>
+            <p>Formulir pendaftaran asisten laboratorium.</p>
+            <a href="pendaftaran.html">Buka</a>
+        </div>
+
+        <div class="card">
+            <h2>Portal Akun</h2>
+            <p>Halaman login sistem laboratorium.</p>
+            <a href="akun.html">Buka</a>
+        </div>
+
+    </div>
+
+</body>
+</html>
